@@ -7,18 +7,13 @@ function App() {
 
   const projetos = [
     {
-      nome: "caminhoes",
-      descricao: "Descrição do projeto 10000",
+      nome: "Flow Carga",
+      descricao: "Esse sistema permitir que o usuário compartilhe sua localização em tempo real com contatos selecionados, em situações de segurança, trajeto rotineiro ou emergência",
       link: "#"
     },
     {
-      nome: "Projeto 2",
-      descricao: "Descrição do projeto 2",
-      link: "#"
-    },
-    {
-      nome: "Projeto 3",
-      descricao: "Descrição do projeto 3",
+      nome: "Comecio livre",
+      descricao: "Um sistema voltado para que revendedoras multimarcas em produtos para a beleza em geral coloquem seus produtos exportos na intenet assim criando um ecosistema de venda totalmente online",
       link: "#"
     }
   ];
@@ -60,7 +55,11 @@ function App() {
 
         <section id="sobre">
           <h1>Sobre mim</h1>
-          <p>Sou desenvolvedor iniciante aprendendo HTML, CSS</p>
+          <p>Olá, meu nome é Júlia e sou revendedora multimarcas de perfumaria e maquiagem.
+Sou apaixonada pelo o universo da beleza e trabalho ajudando minhas (os) clientes a realçarem sua autoestima e beleza com produtos de qualidade das melhores marcas do mercado.
+Meu compromisso é oferecer produtos originais, e variáveis, sempre com um atendimento próximo e de confiança
+E também aluna do curso de tecnologia em sistema para internet.
+</p>
         </section>
 
         <section style={{ display: "flex", justifyContent: "center" }}>
